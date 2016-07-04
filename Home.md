@@ -20,4 +20,8 @@ https://afternoon-bayou-12442.herokuapp.com/
 # Example JSON result of /introsde/user/getDetail
 `{"idPerson":1,"gender":"Male","name":"Goksel","lastname":"Tolan","age":24,"email":"Gmail"}`
 
+# To run the code
+go to the folder in your terminal and run 
+`ant start`
+
 
